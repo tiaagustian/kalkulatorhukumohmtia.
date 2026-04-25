@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #3852B4, #EAF0FF);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* layout utama */
+.app {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* kartu kalkulator */
+.container {
+    background: linear-gradient(135deg, #3852B4, #5E7AC4);
+    padding: 25px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 350px;
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* input */
+select,
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* pesan error */
+#error {
+    color: #ffb4b4;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+/* tombol */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #E88935, #E3B376);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* hasil */
+.hasil {
+    margin-top: 15px;
+    padding: 12px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    text-align: center;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: 0.3s;
+}
+
+.hasil.show {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* sidebar */
+.sidebar {
+    width: 100%;
+    max-width: 280px;
+    padding: 15px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    max-height: 420px;
+    overflow-y: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sidebar button {
+    width: auto;
+    padding: 5px 10px;
+    background: #ff6b6b;
+}
+
+/* item riwayat */
+.riwayat-item {
+    background: rgba(255,255,255,0.1);
+    padding: 8px;
+    margin-top: 8px;
+    border-radius: 8px;
+}
+
+/* tablet */
+@media (max-width: 768px) {
+    .app {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container,
+    .sidebar {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .sidebar {
+        max-height: none;
+    }
+}
+
+/* hp kecil */
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    button {
+        padding: 10px;
+    }
+}
